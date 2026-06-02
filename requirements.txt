@@ -6,11 +6,13 @@
 #
 aiohappyeyeballs==2.6.2
     # via aiohttp
+aiohttp==3.14.0
+    # via pytest-aiohttp
 aiosignal==1.4.0
     # via aiohttp
 attrs==26.1.0
     # via aiohttp
-coverage==7.13.4
+coverage==7.14.1
     # via -r requirements.in
 frozenlist==1.8.0
     # via
@@ -49,6 +51,3 @@ typing-extensions==4.15.0
     #   pytest-asyncio
 yarl==1.24.2
     # via aiohttp
-
-# The following packages are considered to be unsafe in a requirements file:
-# aiohttp
