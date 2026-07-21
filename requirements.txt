@@ -10,7 +10,7 @@ aiosignal==1.4.0
     # via aiohttp
 attrs==26.1.0
     # via aiohttp
-coverage==7.13.4
+coverage==7.15.2
     # via -r requirements.in
 frozenlist==1.8.0
     # via
